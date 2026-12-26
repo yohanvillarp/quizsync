@@ -1,5 +1,9 @@
 # QuizSync ⚡
 
+> [!IMPORTANT]
+> **Repositorio archivado / v1 histórica.**
+> Este proyecto ha evolucionado y se ha consolidado en **[QuizPit](https://github.com/yohanvillarp/quizpit)**, el monorepo unificado que integra `api-core`, `game-engine`, `cliente-web`, `cliente-mobile` (Android), `studio`, `qa` y paquetes compartidos (`@quizpit/contracts`, `@quizpit/config`). Todo desarrollo activo continúa allí.
+
 <p align="center">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
